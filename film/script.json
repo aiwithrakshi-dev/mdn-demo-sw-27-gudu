@@ -1,0 +1,146 @@
+{
+  "title": "Gudu — Private AI that never leaves your building",
+  "voice": "en-in-advisor-8",
+  "language_code": "en-IN",
+  "style": "warm, calm, confident",
+  "credit": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "whatsapp": "+91 8861 241984",
+  "chapters": [
+    {
+      "id": "01-intro",
+      "counter": "01 / 08",
+      "layout": "intro",
+      "eyebrow": "PRIVATE AI FOR REGULATED TEAMS",
+      "headline": "AI that never leaves your building.",
+      "subline": "On-premises document search and cited multilingual chat for co-operative banks, hospitals, law firms, and manufacturers.",
+      "chips": ["Runs on your own server", "Answers with sources", "Kannada · Hindi · English"],
+      "calloutTitle": "Every answer cites its page",
+      "calloutSub": "Every question on the audit log",
+      "url": "gudu.local/box/hdccb-hq",
+      "narration": "Welcome to Gudu: private AI for your documents, running on a server inside your own building. Built for co-operative banks, hospitals, law firms, and regulated teams, every answer cites its exact page and every question is recorded on a tamper-evident audit log."
+    },
+    {
+      "id": "02-stays-inside",
+      "counter": "02 / 08",
+      "layout": "chapter",
+      "eyebrow": "STAYS INSIDE",
+      "headline": "Private AI on your own server",
+      "bullets": [
+        "Runs open-weight models locally via Ollama or vLLM",
+        "Zero cloud API keys; works completely air-gapped",
+        "Extractive fallback keeps search live without a GPU"
+      ],
+      "highlightTitle": "Nothing leaves the building",
+      "highlightSub": "Hardware-enforced LAN isolation with default-deny egress",
+      "url": "gudu.local/box/hdccb-hq/admin",
+      "narration": "Gudu runs entirely on your own hardware, powered by open-weight models through Ollama or V-L-L-M. No external cloud API keys are required, and even in a fully air-gapped vault, nothing leaves the building."
+    },
+    {
+      "id": "03-documents",
+      "counter": "03 / 08",
+      "layout": "chapter",
+      "eyebrow": "YOUR DOCUMENTS",
+      "headline": "Bring in files, even scanned Kannada",
+      "bullets": [
+        "Ingests PDF, Word, Excel, text, and scanned circulars",
+        "Built-in OCR for Kannada, Hindi, and English scripts",
+        "Version tracking keeps superseded circulars archived"
+      ],
+      "highlightTitle": "OCR in three languages",
+      "highlightSub": "Heading-aware chunking preserves tables and page numbers",
+      "url": "gudu.local/box/hdccb-hq/collections",
+      "narration": "Drop in PDFs, Word documents, spreadsheets, or scanned circulars. Gudu runs local OCR across Kannada, Hindi, and English, preserving every heading, page number, and document version automatically."
+    },
+    {
+      "id": "04-search",
+      "counter": "04 / 08",
+      "layout": "chapter",
+      "eyebrow": "SEARCH",
+      "headline": "Find the right page in seconds",
+      "bullets": [
+        "Hybrid keyword and multilingual vector retrieval",
+        "Filter by collection, language, or latest version",
+        "Side-by-side document preview highlights exact spans"
+      ],
+      "highlightTitle": "Keywords and meaning together",
+      "highlightSub": "Reciprocal Rank Fusion combines exact terms and semantics",
+      "url": "gudu.local/box/hdccb-hq/search",
+      "narration": "Hybrid search combines exact keyword matching with multilingual semantic embeddings. Staff can filter by collection or language and inspect matching passages side by side in seconds."
+    },
+    {
+      "id": "05-answers",
+      "counter": "05 / 08",
+      "layout": "chapter",
+      "eyebrow": "ANSWERS WITH SOURCES",
+      "headline": "Ask in Kannada or English",
+      "bullets": [
+        "Numbered inline citations link to exact source pages",
+        "Honest refusal when documents do not hold the answer",
+        "Prompt templates speed up recurring branch queries"
+      ],
+      "highlightTitle": "Every claim cited to a page",
+      "highlightSub": "No hallucinations; unverified answers are never invented",
+      "url": "gudu.local/box/hdccb-hq",
+      "narration": "Ask a policy question in Kannada or English. Gudu streams a grounded answer with clickable page citations, and honestly says it could not find an answer whenever your documents do not cover it."
+    },
+    {
+      "id": "06-access-audit",
+      "counter": "06 / 08",
+      "layout": "chapter",
+      "eyebrow": "ACCESS & AUDIT",
+      "headline": "Everyone sees only what they should",
+      "bullets": [
+        "Collection permissions filter results before retrieval",
+        "Clerks never see restricted board minutes or HR files",
+        "SHA-256 hash-chained audit log detects any tampering"
+      ],
+      "highlightTitle": "A tamper-evident audit chain",
+      "highlightSub": "One-click integrity check and CSV or JSON audit export",
+      "url": "gudu.local/box/hdccb-hq/audit",
+      "narration": "Permissions are enforced before retrieval begins, so a branch clerk never sees restricted board minutes. Every search, login, and permission change is sealed in a SHA-256 hash-chained audit log."
+    },
+    {
+      "id": "07-fleet-console",
+      "counter": "07 / 08",
+      "layout": "chapter",
+      "eyebrow": "FLEET CONSOLE",
+      "headline": "Manage every box without seeing data",
+      "bullets": [
+        "Monitor CPU, memory, uptime, and alerts across sites",
+        "Strict allowlist blocks all prompts and document text",
+        "Public What We See page proves zero content access"
+      ],
+      "highlightTitle": "Numbers and versions only",
+      "highlightSub": "Every outbound heartbeat is inspectable by your IT team",
+      "url": "gudu.local/console",
+      "narration": "The separate cloud Fleet Console lets IT teams monitor health, uptime, and alerts across every branch. A strict schema allowlist ensures only numbers and software versions are ever sent—never documents or prompts."
+    },
+    {
+      "id": "08-updates",
+      "counter": "08 / 08",
+      "layout": "chapter",
+      "eyebrow": "SIGNED UPDATES",
+      "headline": "Updates you can verify, even offline",
+      "bullets": [
+        "Ed25519 cryptographic signing on every release bundle",
+        "Staged canary and production rollout rings with approvals",
+        "Offline USB licences never lock out your documents"
+      ],
+      "highlightTitle": "USB-ready for air-gapped sites",
+      "highlightSub": "Tampered bundles are refused before anything touches disk",
+      "url": "gudu.local/console/releases",
+      "narration": "Every software release and offline licence is signed with Ed25519 keys. Air-gapped sites verify and apply updates from USB, and an expired licence never locks you out of your own documents."
+    },
+    {
+      "id": "09-outro",
+      "counter": "",
+      "layout": "outro",
+      "eyebrow": "",
+      "headline": "Your documents.\nYour building. Your AI.",
+      "subline": "Co-operative banks · Hospitals · Law firms · Manufacturers | Open-weight models, on premises",
+      "cta": "WhatsApp Contact: +91 8861 241984 · Start Free Today",
+      "credit": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+      "narration": "Gudu. Your documents, your building, your AI. Designed and developed by MyDesignNexus. Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+/*!
+ * Gudu · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+ * mydesignnexus
+ */
+
+:root {
+  /* Woven Nest — Light (default) */
+  --bg: #F7F5F0;
+  --surface: #FFFFFF;
+  --surface-2: #EFECE5;
+  --line: #DDD8CE;
+  --ink: #1A1C22;
+  --ink-2: #5F626A;
+  --primary: #2B4C9B;
+  --on-primary: #FFFFFF;
+  --cite: #8A5A1F;
+  --cite-tint: rgba(138, 90, 31, 0.20);
+  --cite-soft: rgba(138, 90, 31, 0.10);
+  --ok: #1E7A4C;
+  --ok-tint: rgba(30, 122, 76, 0.12);
+  --warn: #A16207;
+  --warn-tint: rgba(161, 98, 7, 0.12);
+  --danger: #B42318;
+  --danger-tint: rgba(180, 35, 24, 0.12);
+  --offline: #5F626A;
+  --offline-tint: rgba(95, 98, 106, 0.12);
+
+  /* Typography */
+  --font-sans: "Noto Sans", "Noto Sans Kannada", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-serif: "Noto Serif", "Noto Serif Kannada", "Noto Serif Devanagari", Georgia, serif;
+  --font-mono: "Noto Sans Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing tokens */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-14: 56px;
+  --space-20: 80px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* Beautiful shadows (light) */
+  --shadow-1: 0 1px 2px rgba(26, 28, 34, 0.05), 0 4px 12px rgba(26, 28, 34, 0.06);
+  --shadow-2: 0 2px 6px rgba(26, 28, 34, 0.06), 0 16px 40px rgba(26, 28, 34, 0.11);
+
+  /* Map to shadcn/ui CSS vars */
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary-foreground: var(--on-primary);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--ink);
+  --muted: var(--surface-2);
+  --muted-foreground: var(--ink-2);
+  --accent: var(--surface-2);
+  --accent-foreground: var(--ink);
+  --destructive: var(--danger);
+  --destructive-foreground: #FFFFFF;
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--primary);
+  --radius: 10px;
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--on-primary);
+  --sidebar-accent: var(--surface-2);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--primary);
+}
+
+.dark {
+  /* Woven Nest — Dark */
+  --bg: #111317;
+  --surface: #191C21;
+  --surface-2: #21252B;
+  --line: #2E333A;
+  --ink: #ECEAE4;
+  --ink-2: #A6A7A3;
+  --primary: #8EB0F2;
+  --on-primary: #0B1A3A;
+  --cite: #D9A866;
+  --cite-tint: rgba(217, 168, 102, 0.20);
+  --cite-soft: rgba(217, 168, 102, 0.12);
+  --ok: #4FD18F;
+  --ok-tint: rgba(79, 209, 143, 0.14);
+  --warn: #FACC15;
+  --warn-tint: rgba(250, 204, 21, 0.14);
+  --danger: #F47067;
+  --danger-tint: rgba(244, 112, 103, 0.15);
+  --offline: #A6A7A3;
+  --offline-tint: rgba(166, 167, 163, 0.14);
+
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.35), 0 4px 12px rgba(0, 0, 0, 0.32);
+  --shadow-2: 0 4px 10px rgba(0, 0, 0, 0.40), 0 20px 44px rgba(0, 0, 0, 0.50);
+
+  --destructive-foreground: #111317;
+}

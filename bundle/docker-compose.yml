@@ -1,0 +1,97 @@
+# Gudu · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+# mydesignnexus
+# Physical On-Premises Gudu Box Stack (Docker Compose)
+# Zero cloud dependencies required. All data, embeddings, and models stay on your LAN.
+
+services:
+  gudu-box:
+    image: gudu/box:1.6.3
+    container_name: gudu-box
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:3000"
+    environment:
+      NODE_ENV: production
+      GUDU_MODE: box
+      GUDU_BOX_SLUG: ${GUDU_BOX_SLUG:-local-box}
+      GUDU_ORG_NAME: ${GUDU_ORG_NAME:-Local Regulated Institution}
+      GUDU_SITE_NAME: ${GUDU_SITE_NAME:-Head Office}
+      GUDU_AIRGAPPED: ${GUDU_AIRGAPPED:-true}
+      DATABASE_URL: mysql://gudu:${GUDU_DB_PASSWORD}@gudu-db:3306/gudu_box
+      MODEL_BASE_URL: ${MODEL_BASE_URL:-http://gudu-model:11434/v1}
+      MODEL_NAME: ${MODEL_NAME:-gemma-3-27b-it}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-bge-m3}
+      CONSOLE_URL: ${CONSOLE_URL:-}
+      SESSION_SECRET: ${SESSION_SECRET}
+    volumes:
+      - gudu_data:/var/lib/gudu/documents
+      - gudu_backups:/var/lib/gudu/backups
+      - ./licence.gudu.json:/etc/gudu/licence.gudu.json:ro
+    depends_on:
+      gudu-db:
+        condition: service_healthy
+    networks:
+      - gudu_internal
+
+  gudu-db:
+    image: mysql:8.4
+    container_name: gudu-db
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: gudu_box
+      MYSQL_USER: gudu
+      MYSQL_PASSWORD: ${GUDU_DB_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${GUDU_DB_ROOT_PASSWORD}
+    volumes:
+      - gudu_mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - gudu_internal
+
+  gudu-model:
+    image: ollama/ollama:0.5.7
+    container_name: gudu-model
+    restart: unless-stopped
+    volumes:
+      - gudu_models:/root/.ollama
+    networks:
+      - gudu_internal
+    # Uncomment for NVIDIA GPU passthrough:
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+
+  gudu-proxy:
+    image: caddy:2.9-alpine
+    container_name: gudu-proxy
+    restart: unless-stopped
+    ports:
+      - "443:443"
+      - "80:80"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - gudu_caddy:/data
+    depends_on:
+      - gudu-box
+    networks:
+      - gudu_internal
+
+volumes:
+  gudu_data:
+  gudu_backups:
+  gudu_mysql:
+  gudu_models:
+  gudu_caddy:
+
+networks:
+  gudu_internal:
+    driver: bridge
+    internal: true

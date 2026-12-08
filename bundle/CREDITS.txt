@@ -1,0 +1,7 @@
+Gudu (ಗೂಡು) — Private On-Premises AI Box
+Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+WhatsApp Contact: +91 8861 241984
+
+All open-weight models run locally on customer hardware under their respective licences
+(Apache 2.0, MIT, Gemma Terms of Use). Zero customer documents, prompts, or answers
+leave the physical appliance.

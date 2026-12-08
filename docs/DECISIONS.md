@@ -1,0 +1,8 @@
+<!-- Gudu · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ -->
+# Architecture & Engineering Decisions
+
+1. **Managed MySQL via Drizzle ORM:** Per Section 1.3 and Manus platform capabilities, the hosted app uses Manus's managed MySQL database with Drizzle ORM (`mysql2` pool with 240s idle timeout and single read retry on dropped connection). Embeddings are stored as JSON float arrays in MySQL and searched with exact in-memory cosine similarity per box (fast below 100,000 chunks); the physical-box `bundle/` uses PostgreSQL with `pgvector` HNSW indexes.
+2. **Custom Email/Password Auth with Preview-Safe Cookies:** Per Section 10, custom bcrypt (cost 12) email/password authentication replaces Manus OAuth. Session cookies (`gd_console` and `gd_box`) use `HttpOnly`, `SameSite=None; Secure` in HTTPS Preview/production so embedded cross-site iframes receive cookies cleanly, while storing only SHA-256 token hashes in the database.
+3. **Single-Origin Hosted Architecture:** In `APP_MODE=hosted`, one Express server serves the landing page, public pages, `/api/v1/*` (console), `/box/:slug/api/v1/*` (virtual demo boxes), and the built React SPA. Console route modules never import box content tables or box repositories, enforced by automated tests.
+4. **100% Self-Hosted Typography:** All Noto Sans, Noto Serif, Noto Sans Mono, Kannada, and Devanagari fonts are bundled via `@fontsource` packages so neither the console nor the box makes external CDN font requests.
+5. **Strict Zero-Content Telemetry:** `shared/telemetry.ts` defines a strict Zod schema with `.strict()` (rejecting any unknown key) so neither online heartbeats nor air-gapped status files can ever transmit document names, passages, questions, or answers.

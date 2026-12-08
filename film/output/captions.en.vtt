@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:19.200
+Welcome to Gudu: private AI for your documents, running on a server inside your own building. Built for co-operative banks, hospitals, law firms, and regulated teams, every answer cites its exact page and every question is recorded on a tamper-evident audit log.
+
+00:00:19.850 --> 00:00:36.250
+Gudu runs entirely on your own hardware, powered by open-weight models through Ollama or V-L-L-M. No external cloud API keys are required, and even in a fully air-gapped vault, nothing leaves the building.
+
+00:00:36.900 --> 00:00:51.660
+Drop in PDFs, Word documents, spreadsheets, or scanned circulars. Gudu runs local OCR across Kannada, Hindi, and English, preserving every heading, page number, and document version automatically.
+
+00:00:52.310 --> 00:01:05.590
+Hybrid search combines exact keyword matching with multilingual semantic embeddings. Staff can filter by collection or language and inspect matching passages side by side in seconds.
+
+00:01:06.240 --> 00:01:18.760
+Ask a policy question in Kannada or English. Gudu streams a grounded answer with clickable page citations, and honestly says it could not find an answer whenever your documents do not cover it.
+
+00:01:19.410 --> 00:01:34.090
+Permissions are enforced before retrieval begins, so a branch clerk never sees restricted board minutes. Every search, login, and permission change is sealed in a SHA-256 hash-chained audit log.
+
+00:01:34.740 --> 00:01:50.540
+The separate cloud Fleet Console lets IT teams monitor health, uptime, and alerts across every branch. A strict schema allowlist ensures only numbers and software versions are ever sent—never documents or prompts.
+
+00:01:51.190 --> 00:02:05.510
+Every software release and offline licence is signed with Ed25519 keys. Air-gapped sites verify and apply updates from USB, and an expired licence never locks you out of your own documents.
+
+00:02:06.160 --> 00:02:23.200
+Gudu. Your documents, your building, your AI. Designed and developed by MyDesignNexus. Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.

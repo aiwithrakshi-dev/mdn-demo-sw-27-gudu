@@ -1,0 +1,116 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "total_duration": 144.8,
+  "chapters": [
+    {
+      "id": "01-intro",
+      "counter": "01 / 08",
+      "eyebrow": "PRIVATE AI FOR REGULATED TEAMS",
+      "headline": "AI that never leaves your building.",
+      "start": 0.0,
+      "speech_duration": 19.2,
+      "duration": 19.85,
+      "end": 19.85,
+      "wav": "/home/ubuntu/gudu/film/audio/01-intro.wav",
+      "narration": "Welcome to Gudu: private AI for your documents, running on a server inside your own building. Built for co-operative banks, hospitals, law firms, and regulated teams, every answer cites its exact page and every question is recorded on a tamper-evident audit log."
+    },
+    {
+      "id": "02-stays-inside",
+      "counter": "02 / 08",
+      "eyebrow": "STAYS INSIDE",
+      "headline": "Private AI on your own server",
+      "start": 19.85,
+      "speech_duration": 16.4,
+      "duration": 17.05,
+      "end": 36.9,
+      "wav": "/home/ubuntu/gudu/film/audio/02-stays-inside.wav",
+      "narration": "Gudu runs entirely on your own hardware, powered by open-weight models through Ollama or V-L-L-M. No external cloud API keys are required, and even in a fully air-gapped vault, nothing leaves the building."
+    },
+    {
+      "id": "03-documents",
+      "counter": "03 / 08",
+      "eyebrow": "YOUR DOCUMENTS",
+      "headline": "Bring in files, even scanned Kannada",
+      "start": 36.9,
+      "speech_duration": 14.76,
+      "duration": 15.41,
+      "end": 52.31,
+      "wav": "/home/ubuntu/gudu/film/audio/03-documents.wav",
+      "narration": "Drop in PDFs, Word documents, spreadsheets, or scanned circulars. Gudu runs local OCR across Kannada, Hindi, and English, preserving every heading, page number, and document version automatically."
+    },
+    {
+      "id": "04-search",
+      "counter": "04 / 08",
+      "eyebrow": "SEARCH",
+      "headline": "Find the right page in seconds",
+      "start": 52.31,
+      "speech_duration": 13.28,
+      "duration": 13.93,
+      "end": 66.24,
+      "wav": "/home/ubuntu/gudu/film/audio/04-search.wav",
+      "narration": "Hybrid search combines exact keyword matching with multilingual semantic embeddings. Staff can filter by collection or language and inspect matching passages side by side in seconds."
+    },
+    {
+      "id": "05-answers",
+      "counter": "05 / 08",
+      "eyebrow": "ANSWERS WITH SOURCES",
+      "headline": "Ask in Kannada or English",
+      "start": 66.24,
+      "speech_duration": 12.52,
+      "duration": 13.17,
+      "end": 79.41,
+      "wav": "/home/ubuntu/gudu/film/audio/05-answers.wav",
+      "narration": "Ask a policy question in Kannada or English. Gudu streams a grounded answer with clickable page citations, and honestly says it could not find an answer whenever your documents do not cover it."
+    },
+    {
+      "id": "06-access-audit",
+      "counter": "06 / 08",
+      "eyebrow": "ACCESS & AUDIT",
+      "headline": "Everyone sees only what they should",
+      "start": 79.41,
+      "speech_duration": 14.68,
+      "duration": 15.33,
+      "end": 94.74,
+      "wav": "/home/ubuntu/gudu/film/audio/06-access-audit.wav",
+      "narration": "Permissions are enforced before retrieval begins, so a branch clerk never sees restricted board minutes. Every search, login, and permission change is sealed in a SHA-256 hash-chained audit log."
+    },
+    {
+      "id": "07-fleet-console",
+      "counter": "07 / 08",
+      "eyebrow": "FLEET CONSOLE",
+      "headline": "Manage every box without seeing data",
+      "start": 94.74,
+      "speech_duration": 15.8,
+      "duration": 16.45,
+      "end": 111.19,
+      "wav": "/home/ubuntu/gudu/film/audio/07-fleet-console.wav",
+      "narration": "The separate cloud Fleet Console lets IT teams monitor health, uptime, and alerts across every branch. A strict schema allowlist ensures only numbers and software versions are ever sent\u2014never documents or prompts."
+    },
+    {
+      "id": "08-updates",
+      "counter": "08 / 08",
+      "eyebrow": "SIGNED UPDATES",
+      "headline": "Updates you can verify, even offline",
+      "start": 111.19,
+      "speech_duration": 14.32,
+      "duration": 14.97,
+      "end": 126.16,
+      "wav": "/home/ubuntu/gudu/film/audio/08-updates.wav",
+      "narration": "Every software release and offline licence is signed with Ed25519 keys. Air-gapped sites verify and apply updates from USB, and an expired licence never locks you out of your own documents."
+    },
+    {
+      "id": "09-outro",
+      "counter": "",
+      "eyebrow": "",
+      "headline": "Your documents.\nYour building. Your AI.",
+      "start": 126.16,
+      "speech_duration": 17.04,
+      "duration": 18.64,
+      "end": 144.8,
+      "wav": "/home/ubuntu/gudu/film/audio/09-outro.wav",
+      "narration": "Gudu. Your documents, your building, your AI. Designed and developed by MyDesignNexus. Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today."
+    }
+  ]
+}
